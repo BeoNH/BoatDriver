@@ -32,6 +32,7 @@ Không ads / analytics. Network chỉ qua `core/NetworkManager` (portal: `/login
 - Game logic chạy trong toạ độ C3 (y xuống, góc CW) rồi convert khi render (`setPosition(x,-y)`, `angle=-a`).
 - Port công thức đúng như spec (lerp theo dt, "Every X s" dùng `Every`). Không tự thêm cơ chế.
 - Không sửa `.meta`, `library/`, `temp/`. Scene chỉ sửa qua MCP.
+- `.scene`, `.prefab`, `.meta` rất dài: chỉ grep hoặc đọc theo khoảng dòng, không đọc cả file.
 
 ## Công cụ
 - Cocos editor phải mở project (MCP Funplay port 21458, profile **full** 106 tools). Phiên mới nạp qua `.mcp.json`;
